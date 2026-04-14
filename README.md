@@ -1,1 +1,1 @@
-# Sistema-Simple-de-Gesti-n-Tratamientos-M-dicos
+# Sistema-Simple-de-Gestión-Tratamientos-Médicos
